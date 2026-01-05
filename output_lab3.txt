@@ -1,0 +1,139 @@
+
+================ POS TAGGING (MY TEXT) ================
+Text: Customer value proposition has become one of the most widely used terms in business markets. Our research shows that many value propositions make claims without evidence. The supplier offered a price concession to win the business, leaving money on the table.
+
+--- Token / POS / Tag (first 60) ---
+01. Customer        NOUN   NN
+02. value           NOUN   NN
+03. proposition     NOUN   NN
+04. has             AUX    VBZ
+05. become          VERB   VBN
+06. one             NUM    CD
+07. of              ADP    IN
+08. the             DET    DT
+09. most            ADV    RBS
+10. widely          ADV    RB
+11. used            VERB   VBN
+12. terms           NOUN   NNS
+13. in              ADP    IN
+14. business        NOUN   NN
+15. markets         NOUN   NNS
+16. .               PUNCT  .
+17. Our             PRON   PRP$
+18. research        NOUN   NN
+19. shows           VERB   VBZ
+20. that            SCONJ  IN
+21. many            ADJ    JJ
+22. value           NOUN   NN
+23. propositions    NOUN   NNS
+24. make            VERB   VBP
+25. claims          NOUN   NNS
+26. without         ADP    IN
+27. evidence        NOUN   NN
+28. .               PUNCT  .
+29. The             DET    DT
+30. supplier        NOUN   NN
+31. offered         VERB   VBD
+32. a               DET    DT
+33. price           NOUN   NN
+34. concession      NOUN   NN
+35. to              PART   TO
+36. win             VERB   VB
+37. the             DET    DT
+38. business        NOUN   NN
+39. ,               PUNCT  ,
+40. leaving         VERB   VBG
+41. money           NOUN   NN
+42. on              ADP    IN
+43. the             DET    DT
+44. table           NOUN   NN
+45. .               PUNCT  .
+
+--- POS Distribution (top) ---
+NOUN   17
+VERB   7
+DET    5
+ADP    4
+PUNCT  4
+ADV    2
+AUX    1
+NUM    1
+PRON   1
+SCONJ  1
+ADJ    1
+PART   1
+
+================ COLLOCATIONS / BIGRAMS (MY TEXT) ================
+
+--- Top bigrams by frequency ---
+value proposition: 2
+customer value: 1
+proposition widely: 1
+widely term: 1
+term business: 1
+business market: 1
+market research: 1
+research show: 1
+show value: 1
+proposition claim: 1
+claim evidence: 1
+evidence supplier: 1
+supplier offer: 1
+offer price: 1
+price concession: 1
+concession win: 1
+win business: 1
+business leave: 1
+leave money: 1
+money table: 1
+
+================ BROWN BIGRAMS (DATASET) ================
+Reading: brown_bigrams.tbl.txt
+
+--- Top bigrams by Chi-square ---
+of the                    chisq=10154323393536972.000  O11=9676
+for the                   chisq=2620621624633588.500  O11=1843
+of .                      chisq=2500425522797626.500  O11=13
+has been                  chisq=2180080447581245.750  O11=567
+on the                    chisq=1552320725151011.000  O11=2441
+to be                     chisq=1442645557876831.750  O11=1715
+at the                    chisq=1317860968958976.000  O11=1653
+and of                    chisq=1092233429050474.875  O11=115
+a new                     chisq=1065635005566242.000  O11=257
+by the                    chisq=841985526260290.375  O11=1346
+in a                      chisq=766160737420183.875  O11=1409
+up and                    chisq=757170292765490.125  O11=89
+it was                    chisq=685604819118760.125  O11=1338
+when the                  chisq=656452888663711.125  O11=414
+was .                     chisq=559463275997859.125  O11=35
+of in                     chisq=474325517195051.125  O11=5
+if he                     chisq=467399503761915.750  O11=211
+with the                  chisq=433369549191860.625  O11=1530
+in this                   chisq=426961243720421.375  O11=539
+among the                 chisq=358101601039141.312  O11=170
+
+--- Top bigrams by Log-likelihood (G^2) ---
+get you                   loglik=30469805.190  O11=5
+asking for                loglik=26164337.795  O11=17
+claim for                 loglik=26163959.719  O11=7
+six or                    loglik=25443952.168  O11=8
+standards for             loglik=24068031.606  O11=7
+exchange for              loglik=24068031.606  O11=7
+committee for             loglik=23124671.254  O11=5
+has now                   loglik=22597339.872  O11=9
+the john                  loglik=22012268.127  O11=16
+only one                  loglik=21966267.882  O11=85
+form an                   loglik=21883144.416  O11=5
+now they                  loglik=21728494.675  O11=12
+orders for                loglik=21685085.771  O11=9
+budget for                loglik=21685085.771  O11=9
+credit for                loglik=21685085.771  O11=9
+symbol for                loglik=21685021.517  O11=7
+regard for                loglik=21684989.870  O11=6
+were ready                loglik=21487756.868  O11=6
+were looking              loglik=21487726.038  O11=5
+formula for               loglik=21381530.634  O11=8
+
+Saved top-scored bigrams to: brown_bigrams_scored_top.csv
+
+DONE. Output saved to output_lab3.txt
